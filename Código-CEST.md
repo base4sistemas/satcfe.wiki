@@ -47,3 +47,5 @@ produto = ProdutoServico(
                 ObsFiscoDet(xCampoDet='Cod. CEST', xTextoDet='0800100'),
             ])
 ```
+
+O uso dos elementos `I18` (`xCampoDet`) e `I19` (`xTextoDet`) foi confirmado na **ER 2.17.10**.
