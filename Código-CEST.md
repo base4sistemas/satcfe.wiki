@@ -16,6 +16,8 @@ O CEST, **Código Especificador de Substituição Tributária**, deverá ser inf
 > 
 > **Artigo 2º** - Esta portaria entra em vigor na data de sua publicação, produzindo efeitos a partir de 01-01-2016.
 
+O **Convênio ICMS 139** de 4 de dezembro de 2015 **alterou a data de início da utilização dos códigos CEST** para **1º de abril de 2016**, conforme [publicado no DOU em 7/12/2015](http://www.fazenda.sp.gov.br/sat/legislacao/DOU%202015_12_07_CONVENIO%20ICMS%20139.pdf).
+
 Especificando CEST
 -------------------
 
