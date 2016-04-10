@@ -1,4 +1,6 @@
-O CEST, **Código Especificador de Substituição Tributária**, deverá ser informado nos CF-e-SAT emitidos à partir de 1º de janeiro de 2016. O hardware SAT não deverá sofrer nenhum impacto, mas o software de automação deverá informar o CEST conforme cita a **Portaria CAT 128/2015** publicada do DOE/SP, transcrita abaixo:
+Data da obrigatoriedade é **01-10-2016**. Para detalhes veja a seção sobre **Adiamentos** logo abaixo neste documento.
+
+O CEST, **Código Especificador de Substituição Tributária**, ~~deverá ser informado nos CF-e-SAT emitidos à partir de 1º de janeiro de 2016~~. O hardware SAT não deverá sofrer nenhum impacto, mas o software de automação deverá informar o CEST conforme cita a **Portaria CAT 128/2015** publicada do DOE/SP, transcrita abaixo:
 
 > **Portaria CAT 128, de 07-10-2015**
 > **DOE 08-10-2015**
@@ -16,10 +18,13 @@ O CEST, **Código Especificador de Substituição Tributária**, deverá ser inf
 > 
 > **Artigo 2º** - Esta portaria entra em vigor na data de sua publicação, produzindo efeitos a partir de 01-01-2016.
 
-O **Convênio ICMS 139** de 4 de dezembro de 2015 **alterou a data de início da utilização dos códigos CEST** para **1º de abril de 2016**, conforme [publicado no DOU em 7/12/2015](http://www.fazenda.sp.gov.br/sat/legislacao/DOU%202015_12_07_CONVENIO%20ICMS%20139.pdf).
+## Adiamentos
 
-Especificando CEST
--------------------
+~~O **Convênio ICMS 139** de 4 de dezembro de 2015 **alterou a data de início da utilização dos códigos CEST** para **1º de abril de 2016**, conforme [publicado no DOU em 7 de dezembro de 2015](http://www.fazenda.sp.gov.br/sat/legislacao/DOU%202015_12_07_CONVENIO%20ICMS%20139.pdf).~~
+
+A [portaria CAT-50 de 6 de abril de 2016](http://www.fazenda.sp.gov.br/sat/legislacao/vigentes.asp#port) **alterou a data de início da utilização dos códigos CEST** para **1º de outubro de 2016**, conforme [publicado no DOE/SP em 7 de abril de 2016](https://www.imprensaoficial.com.br/DO/BuscaDO2001Documento_11_4.aspx?link=/2016/executivo%2520secao%2520i/abril/07/pag_0024_4BEH0T69HN47BeB22ND4PVUCCSJ.pdf&pagina=24&data=07/04/2016&caderno=Executivo%20I&paginaordenacao=100024)
+
+## Especificando CEST
 
 Segundo a portaria, a entidade a ser utilizada é `satcfe.entidades.ObsFiscoDet`:
 
