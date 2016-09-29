@@ -22,7 +22,9 @@ O CEST, **Código Especificador de Substituição Tributária**, ~~deverá ser i
 
 ~~O **Convênio ICMS 139** de 4 de dezembro de 2015 **alterou a data de início da utilização dos códigos CEST** para **1º de abril de 2016**, conforme [publicado no DOU em 7 de dezembro de 2015](http://www.fazenda.sp.gov.br/sat/legislacao/DOU%202015_12_07_CONVENIO%20ICMS%20139.pdf).~~
 
-A [portaria CAT-50 de 6 de abril de 2016](http://www.fazenda.sp.gov.br/sat/legislacao/vigentes.asp#port) **alterou a data de início da utilização dos códigos CEST** para **1º de outubro de 2016**, conforme [publicado no DOE/SP em 7 de abril de 2016](https://www.imprensaoficial.com.br/DO/BuscaDO2001Documento_11_4.aspx?link=/2016/executivo%2520secao%2520i/abril/07/pag_0024_4BEH0T69HN47BeB22ND4PVUCCSJ.pdf&pagina=24&data=07/04/2016&caderno=Executivo%20I&paginaordenacao=100024)
+~~A [portaria CAT 50 de 6 de abril de 2016](http://www.fazenda.sp.gov.br/sat/legislacao/vigentes.asp#port) **alterou a data de início da utilização dos códigos CEST** para **1º de outubro de 2016**, conforme [publicado no DOE/SP em 7 de abril de 2016](https://www.imprensaoficial.com.br/DO/BuscaDO2001Documento_11_4.aspx?link=/2016/executivo%2520secao%2520i/abril/07/pag_0024_4BEH0T69HN47BeB22ND4PVUCCSJ.pdf&pagina=24&data=07/04/2016&caderno=Executivo%20I&paginaordenacao=100024)~~
+
+A [portaria CAT 100 de 27 de setembro de 2016](http://info.fazenda.sp.gov.br/NXT/gateway.dll/legislacao_tributaria/portaria_cat/pcat1002016.htm?f=templates$fn=document-frame.htm) alterou a data de início da obrigatoriedade para **1° de julho de 2017**.
 
 ## Especificando CEST
 
