@@ -1,4 +1,4 @@
-Data da obrigatoriedade é **01-10-2016**. Para detalhes veja a seção sobre **Adiamentos** logo abaixo neste documento.
+Data da obrigatoriedade é **01-07-2017**. Para detalhes veja a seção sobre **Adiamentos** logo abaixo neste documento.
 
 O CEST, **Código Especificador de Substituição Tributária**, ~~deverá ser informado nos CF-e-SAT emitidos à partir de 1º de janeiro de 2016~~. O hardware SAT não deverá sofrer nenhum impacto, mas o software de automação deverá informar o CEST conforme cita a **Portaria CAT 128/2015** publicada do DOE/SP, transcrita abaixo:
 
