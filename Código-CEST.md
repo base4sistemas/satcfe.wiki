@@ -57,4 +57,4 @@ produto = ProdutoServico(
 
 O uso dos elementos `I18` (`xCampoDet`) e `I19` (`xTextoDet`) foi confirmado na **ER 2.17.10**.
 
-A **ER 2.19.07** especifica o elemento ``I05w`` (``CEST``) a ser incorporado na versão 0.08 do layout do CF-e-SAT, a partir de 01-07-2017.
+Mais detalhes no [incidente #10](https://github.com/base4sistemas/satcfe/issues/10).
