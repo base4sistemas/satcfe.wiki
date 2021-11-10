@@ -11,6 +11,7 @@ A tabela abaixo relaciona os equipamentos (kits de desenvolvimento) SAT testados
 | Fabricante | Equipamento      | Kit SAT (1) | Linux (2) | Windows (3)  |
 |------------|------------------|-------------|-----------|--------------|
 | Bematech   | RB-1000 FI       | Sim (4)     | Sim       | Sim          |
+| Control iD | S@T-iD           | Sim         | Sim       | Sim          |
 | Daruma     | DS-100i          | Sim         | Sim       | Sim          |
 | Dimep      | D-SAT            | Sim         | Sim       | Sim          |
 | Elgin      | Linker I         | Não         | Sim       | Sim          |
